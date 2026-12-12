@@ -1,4 +1,4 @@
-> **Extrato público** do registo do Veramundi, gerado a partir do registo original (privado) a 15 out 2026 e atualizado a 22 out 2026 com as instruções dos textos gerados por IA. As entradas sobre uma lista privada de fontes, fora do protocolo v1 e sem qualquer efeito nas hipóteses H1-H4, foram retiradas (dois selos e duas linhas) ou abreviadas (uma linha); tudo o resto, incluindo datas e impressões digitais, é igual ao original.
+> **Extrato público** do registo do Veramundi, gerado a partir do registo original (privado) a 15 out 2026 e atualizado a 22 out 2026 com as instruções dos textos gerados por IA (e a 12 dez 2026 com as instruções dos resumos das histórias v3). As entradas sobre uma lista privada de fontes, fora do protocolo v1 e sem qualquer efeito nas hipóteses H1-H4, foram retiradas (dois selos e duas linhas) ou abreviadas (uma linha); tudo o resto, incluindo datas e impressões digitais, é igual ao original.
 
 # Registo de selos
 
@@ -26,6 +26,7 @@ Cada linha é acrescentada por `node scripts/selar.mjs`. Não se editam linhas a
 | 2026-10-22T17:42:17.670Z | `sinteses/instrucoes-topicos-v3.md` | bytes | `88a5afa87be67ed406cc4e2625b1e1e6aefa1a8e5d2c357d46be1b8ac152957f` | Instruções dos resumos das pessoas, dos países e dos temas v3: regra 8 (quem diz e quem faz) e mais exemplos de palavras do tema noutro sentido; pedida a 22 out por Pedro Cardoso depois de um resumo do tema Guerra trocar quem afirmou ter abatido drones |
 | 2026-10-22T17:48:28.740Z | `sinteses/instrucoes-historias-v2.md` | bytes | `a58fb553151ff62419f4240039e0afdfa5cb096f1084553702e3199803c6fe51` | Instruções dos resumos das histórias em vários jornais v2: regra 8 (quem diz e quem faz) e nota sobre os números, da política de rigor de 22 out 2026 |
 | 2026-10-22T17:48:28.783Z | `sinteses/instrucoes-v2.md` | bytes | `7954ec075da51166fbb5597df15b2d6122a32c5a2a971b2970466253e1f6eada` | Instruções das sínteses regionais v2: regra 8 (quem diz e quem faz) e nota sobre os números, da política de rigor de 22 out 2026 |
+| 2026-12-12T23:47:17.958Z | `sinteses/instrucoes-historias-v3.md` | bytes | `3746c9f9fb2f474fe274d026e35f78be317af2685d129e459bb8b71f0415e605` | Instruções dos resumos das histórias em vários jornais v3: regra 9 (nomes concretos), o resumo usa o nome do partido, pessoa, instituição ou país que um título citado nomeia; selada a 12 dez com «sela» de Pedro Cardoso |
 
 ## Correções técnicas durante o período
 
